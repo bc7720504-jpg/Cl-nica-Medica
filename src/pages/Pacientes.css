@@ -1,0 +1,69 @@
+.pagina-pacientes {
+    padding: 24px;
+}
+
+.cabecalho-pacientes {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    gap: 16px;
+}
+
+.cabecalho-pacientes h1 {
+    font-size: 28px;
+    color: #343a40;
+}
+
+.botao-novo-paciente {
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.tabela-pacientes {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.tabela-pacientes th,
+.tabela-pacientes td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.tabela-pacientes th {
+    background-color: #f1f3f5;
+}
+
+.botao-acao {
+    padding: 7px 12px;
+    margin-right: 8px;
+    border: none;
+    border-radius: 4px;
+    background-color: #198754;
+    color: white;
+    cursor: pointer;
+}
+
+.botao-excluir {
+    background-color: #dc3545;
+}
+
+@media (max-width: 600px) {
+.cabecalho-pacientes {
+    align-items: flex-start;
+    flex-direction: column;
+}
+
+.tabela-pacientes th,
+.tabela-pacientes td {
+    padding: 8px;
+    font-size: 13px;
+ }
+}
